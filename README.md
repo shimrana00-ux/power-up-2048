@@ -2,8 +2,6 @@
 
 Mana-powered Smash and Double moves.
 
-Built by Shimran Alam with Gemini Canvas. Live and playable.
-
-Play: https://share.gemini.google/VtXLIbkQTLox
+Built by Shimran Alam.
 
 ![Power-Up 2048 demo](demo.svg)
